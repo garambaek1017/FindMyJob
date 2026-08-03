@@ -18,7 +18,7 @@ flowchart LR
 ```
 
 ```text
-AllResume/
+FindMyJob/
 ├─ backend/                 FastAPI API, 수집기, SQLite 처리
 │  ├─ main.py              API 엔드포인트
 │  ├─ collectors.py        사이트별 공고 수집
@@ -43,7 +43,7 @@ Git을 설치하지 않아도 다음 방법으로 받을 수 있습니다.
 1. 이 GitHub 저장소 위쪽의 **Code** 버튼을 누릅니다.
 2. **Download ZIP**을 선택합니다.
 3. 내려받은 ZIP 파일을 마우스 오른쪽 버튼으로 클릭하고 **압축 풀기**를 선택합니다.
-4. 압축을 푼 `AllResume` 폴더를 엽니다.
+4. 압축을 푼 `FindMyJob` 폴더를 엽니다.
 
 Git이 이미 설치되어 있다면 **Code** 메뉴에 표시되는 저장소 주소로 복제해도 됩니다.
 
@@ -79,7 +79,7 @@ npm --version
 
 ### 4. 프로젝트 실행
 
-1. 앞에서 압축을 푼 `AllResume` 폴더를 엽니다.
+1. 앞에서 압축을 푼 `FindMyJob` 폴더를 엽니다.
 2. `start-job-radar.bat`을 더블클릭합니다.
 3. 첫 실행에는 Python 가상환경과 필요한 패키지를 자동으로 설치하므로 잠시 기다립니다.
 4. `Job Radar API`와 `Job Radar Web`이라는 두 개의 서버 창이 열립니다.
